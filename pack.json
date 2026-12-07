@@ -1,0 +1,19 @@
+{
+  "name": "rigLlmComponent",
+  "url": "https://github.com/rigkid/rigLlmComponent.git",
+  "ref": "main",
+  "version": "0.1.0",
+  "author": "Rigkid",
+  "license": "MIT Rigkid Contributors",
+  "description": "Local LLM request PODs (CLlmModel / CLlmSession). DATA ONLY. Speaks rig.llm.*",
+  "dependencies": [
+    {
+      "name": "rigComponent",
+      "url": "https://github.com/rigkid/rigComponent.git",
+      "ref": "main"
+    }
+  ],
+  "include_paths": [
+    "src"
+  ]
+}
