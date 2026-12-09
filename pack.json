@@ -6,13 +6,7 @@
   "author": "Rigkid",
   "license": "MIT Rigkid Contributors",
   "description": "Local LLM request PODs (CLlmModel / CLlmSession). DATA ONLY. Speaks rig.llm.*",
-  "dependencies": [
-    {
-      "name": "rigComponent",
-      "url": "https://github.com/rigkid/rigComponent.git",
-      "ref": "main"
-    }
-  ],
+  "dependencies": [],
   "include_paths": [
     "src"
   ]
